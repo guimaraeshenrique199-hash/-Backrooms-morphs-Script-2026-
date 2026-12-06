@@ -582,8 +582,8 @@ end
 -- 🧱by henrique☢️
 
 
-
---========================================================----              🧱 BACKROOMS MORPHS
+--========================================================--
+--              🧱 BACKROOMS MORPHS
 --                 SCRIPT 2026❗️
 --              🧱 by henrique ☢️
 --========================================================--
@@ -596,6 +596,11 @@ local RunService = game:GetService("RunService")
 --========================================================--
 
 local IMAGE_ID_MAIN = "rbxassetid://109504313940886"
+
+-- NOME EXATO DO TROFÉU
+local TROPHY_NAMES = {
+    "default"
+}
 
 local Coordinates = {
 
@@ -644,11 +649,9 @@ local Coordinates = {
     {"💣 TP TNT",
         404.78, 183.01, 178.64},
 
-    -- BESTA
     {"🏹 TP BESTA",
         -113.47, 52.98, -145.14},
 
-    -- NOVOS ITENS
     {"🎛️ TP ARQUIVO",
         -127.94, 91.77, 30.15},
 
@@ -682,24 +685,9 @@ Gui.Parent = PlayerGui
 local Main = Instance.new("Frame")
 
 Main.Name = "Main"
-
-Main.Size = UDim2.new(
-    0,
-    310,
-    0,
-    450
-)
-
-Main.Position = UDim2.new(
-    0,
-    25,
-    0.5,
-    -225
-)
-
-Main.BackgroundColor3 =
-    Color3.fromRGB(18, 18, 18)
-
+Main.Size = UDim2.new(0, 310, 0, 450)
+Main.Position = UDim2.new(0, 25, 0.5, -225)
+Main.BackgroundColor3 = Color3.fromRGB(18, 18, 18)
 Main.BackgroundTransparency = 0.25
 Main.BorderSizePixel = 0
 Main.ClipsDescendants = true
@@ -723,16 +711,11 @@ MainStroke.Parent = Main
 local Background = Instance.new("ImageLabel")
 
 Background.Name = "Background"
-
-Background.Size =
-    UDim2.new(1, 0, 1, 0)
-
+Background.Size = UDim2.new(1, 0, 1, 0)
 Background.BackgroundTransparency = 1
 Background.BorderSizePixel = 0
-
 Background.Image = IMAGE_ID_MAIN
 Background.ImageTransparency = 0.45
-
 Background.ScaleType = Enum.ScaleType.Crop
 Background.Active = false
 Background.ZIndex = 2
@@ -741,13 +724,8 @@ Background.Parent = Main
 local Overlay = Instance.new("Frame")
 
 Overlay.Name = "ImageOverlay"
-
-Overlay.Size =
-    UDim2.new(1, 0, 1, 0)
-
-Overlay.BackgroundColor3 =
-    Color3.fromRGB(0, 0, 0)
-
+Overlay.Size = UDim2.new(1, 0, 1, 0)
+Overlay.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 Overlay.BackgroundTransparency = 0.78
 Overlay.BorderSizePixel = 0
 Overlay.Active = false
@@ -767,7 +745,6 @@ local TopBar = Instance.new("Frame")
 
 TopBar.Name = "TopBar"
 TopBar.Size = UDim2.new(1, 0, 0, 62)
-
 TopBar.BackgroundTransparency = 1
 TopBar.Active = true
 TopBar.ZIndex = 20
@@ -775,47 +752,27 @@ TopBar.Parent = Main
 
 local Title = Instance.new("TextLabel")
 
-Title.Size =
-    UDim2.new(1, -60, 0, 35)
-
-Title.Position =
-    UDim2.new(0, 12, 0, 3)
-
+Title.Size = UDim2.new(1, -60, 0, 35)
+Title.Position = UDim2.new(0, 12, 0, 3)
 Title.BackgroundTransparency = 1
 Title.Text = "🧱Backrooms morphs"
-
-Title.TextColor3 =
-    Color3.fromRGB(255, 255, 255)
-
+Title.TextColor3 = Color3.fromRGB(255, 255, 255)
 Title.TextSize = 22
 Title.Font = Enum.Font.SciFi
-
-Title.TextXAlignment =
-    Enum.TextXAlignment.Left
-
+Title.TextXAlignment = Enum.TextXAlignment.Left
 Title.ZIndex = 21
 Title.Parent = TopBar
 
 local SubTitle = Instance.new("TextLabel")
 
-SubTitle.Size =
-    UDim2.new(1, -60, 0, 25)
-
-SubTitle.Position =
-    UDim2.new(0, 13, 0, 34)
-
+SubTitle.Size = UDim2.new(1, -60, 0, 25)
+SubTitle.Position = UDim2.new(0, 13, 0, 34)
 SubTitle.BackgroundTransparency = 1
 SubTitle.Text = "Script 2026❗️"
-
-SubTitle.TextColor3 =
-    Color3.fromRGB(255, 255, 255)
-
+SubTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
 SubTitle.TextSize = 15
 SubTitle.Font = Enum.Font.SciFi
-
-SubTitle.TextXAlignment =
-    Enum.TextXAlignment.Left
-
+SubTitle.TextXAlignment = Enum.TextXAlignment.Left
 SubTitle.ZIndex = 21
 SubTitle.Parent = TopBar
 
@@ -826,27 +783,15 @@ SubTitle.Parent = TopBar
 local Close = Instance.new("TextButton")
 
 Close.Name = "Close"
-
-Close.Size =
-    UDim2.new(0, 36, 0, 34)
-
-Close.Position =
-    UDim2.new(1, -43, 0, 7)
-
-Close.BackgroundColor3 =
-    Color3.fromRGB(220, 45, 45)
-
+Close.Size = UDim2.new(0, 36, 0, 34)
+Close.Position = UDim2.new(1, -43, 0, 7)
+Close.BackgroundColor3 = Color3.fromRGB(220, 45, 45)
 Close.BackgroundTransparency = 0.18
 Close.BorderSizePixel = 0
-
 Close.Text = "X"
-
-Close.TextColor3 =
-    Color3.fromRGB(255, 255, 255)
-
+Close.TextColor3 = Color3.fromRGB(255, 255, 255)
 Close.TextSize = 20
 Close.Font = Enum.Font.SciFi
-
 Close.AutoButtonColor = false
 Close.ZIndex = 22
 Close.Parent = TopBar
@@ -867,58 +812,30 @@ CloseStroke.Parent = Close
 local Scroll = Instance.new("ScrollingFrame")
 
 Scroll.Name = "CoordinateList"
-
-Scroll.Size =
-    UDim2.new(1, -20, 1, -185)
-
-Scroll.Position =
-    UDim2.new(0, 10, 0, 68)
-
+Scroll.Size = UDim2.new(1, -20, 1, -185)
+Scroll.Position = UDim2.new(0, 10, 0, 68)
 Scroll.BackgroundTransparency = 1
 Scroll.BorderSizePixel = 0
-
 Scroll.ScrollBarThickness = 5
-
-Scroll.ScrollBarImageColor3 =
-    Color3.fromRGB(255, 255, 255)
-
-Scroll.AutomaticCanvasSize =
-    Enum.AutomaticSize.Y
-
-Scroll.ScrollingDirection =
-    Enum.ScrollingDirection.Y
-
+Scroll.ScrollBarImageColor3 = Color3.fromRGB(255, 255, 255)
+Scroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+Scroll.ScrollingDirection = Enum.ScrollingDirection.Y
 Scroll.Active = true
 Scroll.ZIndex = 20
 Scroll.Parent = Main
 
 local Grid = Instance.new("UIGridLayout")
 
-Grid.CellSize =
-    UDim2.new(0, 138, 0, 50)
-
-Grid.CellPadding =
-    UDim2.new(0, 7, 0, 8)
-
-Grid.HorizontalAlignment =
-    Enum.HorizontalAlignment.Center
-
-Grid.VerticalAlignment =
-    Enum.VerticalAlignment.Top
-
-Grid.SortOrder =
-    Enum.SortOrder.LayoutOrder
-
+Grid.CellSize = UDim2.new(0, 138, 0, 50)
+Grid.CellPadding = UDim2.new(0, 7, 0, 8)
+Grid.HorizontalAlignment = Enum.HorizontalAlignment.Center
+Grid.VerticalAlignment = Enum.VerticalAlignment.Top
+Grid.SortOrder = Enum.SortOrder.LayoutOrder
 Grid.Parent = Scroll
 
 local Padding = Instance.new("UIPadding")
-
-Padding.PaddingTop =
-    UDim.new(0, 5)
-
-Padding.PaddingBottom =
-    UDim.new(0, 12)
-
+Padding.PaddingTop = UDim.new(0, 5)
+Padding.PaddingBottom = UDim.new(0, 12)
 Padding.Parent = Scroll
 
 --========================================================--
@@ -928,13 +845,11 @@ Padding.Parent = Scroll
 local function PressEffect(Button)
 
     local Scale = Instance.new("UIScale")
-
     Scale.Name = "PressScale"
     Scale.Scale = 1
     Scale.Parent = Button
 
     local function Down()
-
         TweenService:Create(
             Scale,
             TweenInfo.new(
@@ -942,15 +857,11 @@ local function PressEffect(Button)
                 Enum.EasingStyle.Quad,
                 Enum.EasingDirection.Out
             ),
-            {
-                Scale = 0.94
-            }
+            {Scale = 0.94}
         ):Play()
-
     end
 
     local function Up()
-
         TweenService:Create(
             Scale,
             TweenInfo.new(
@@ -958,43 +869,25 @@ local function PressEffect(Button)
                 Enum.EasingStyle.Back,
                 Enum.EasingDirection.Out
             ),
-            {
-                Scale = 1
-            }
+            {Scale = 1}
         ):Play()
-
     end
 
     Button.InputBegan:Connect(function(Input)
-
-        if Input.UserInputType ==
-            Enum.UserInputType.MouseButton1
-
-            or Input.UserInputType ==
-            Enum.UserInputType.Touch then
-
+        if Input.UserInputType == Enum.UserInputType.MouseButton1
+            or Input.UserInputType == Enum.UserInputType.Touch then
             Down()
-
         end
-
     end)
 
     Button.InputEnded:Connect(function(Input)
-
-        if Input.UserInputType ==
-            Enum.UserInputType.MouseButton1
-
-            or Input.UserInputType ==
-            Enum.UserInputType.Touch then
-
+        if Input.UserInputType == Enum.UserInputType.MouseButton1
+            or Input.UserInputType == Enum.UserInputType.Touch then
             Up()
-
         end
-
     end)
 
     Button.MouseLeave:Connect(Up)
-
 end
 
 --========================================================--
@@ -1008,17 +901,11 @@ local function GetPromptPart(Prompt)
     end
 
     if Prompt.Parent:IsA("Attachment") then
+        local Parent = Prompt.Parent.Parent
 
-        local Parent =
-            Prompt.Parent.Parent
-
-        if Parent and
-            Parent:IsA("BasePart") then
-
+        if Parent and Parent:IsA("BasePart") then
             return Parent
-
         end
-
     end
 
     if Prompt.Parent:IsA("BasePart") then
@@ -1026,7 +913,102 @@ local function GetPromptPart(Prompt)
     end
 
     return nil
+end
 
+--========================================================--
+-- ACHAR PARTE PRINCIPAL DO TROFÉU
+--========================================================--
+
+local function GetTrophyPart(Object)
+
+    if not Object or not Object.Parent then
+        return nil
+    end
+
+    if Object:IsA("BasePart") then
+        return Object
+    end
+
+    if Object:IsA("Model") then
+
+        if Object.PrimaryPart then
+            return Object.PrimaryPart
+        end
+
+        for _, Item in ipairs(Object:GetDescendants()) do
+            if Item:IsA("BasePart") then
+                return Item
+            end
+        end
+    end
+
+    return nil
+end
+
+--========================================================--
+-- PROCURAR TROFÉUS PELO NOME
+--========================================================--
+
+local function GetNamedTrophies()
+
+    local List = {}
+    local Added = {}
+
+    for _, Object in ipairs(workspace:GetDescendants()) do
+
+        local NameMatches = false
+
+        for _, TrophyName in ipairs(TROPHY_NAMES) do
+            if Object.Name == TrophyName then
+                NameMatches = true
+                break
+            end
+        end
+
+        if NameMatches
+            and (Object:IsA("Model") or Object:IsA("BasePart"))
+            and not Added[Object] then
+
+            local Part = GetTrophyPart(Object)
+
+            if Part then
+
+                Added[Object] = true
+
+                table.insert(List, {
+                    Object = Object,
+                    Part = Part
+                })
+            end
+        end
+    end
+
+    return List
+end
+
+--========================================================--
+-- ENCONTRAR PROMPTS DENTRO DO TROFÉU
+--========================================================--
+
+local function GetTrophyPrompts(Trophy)
+
+    local List = {}
+
+    if not Trophy or not Trophy.Parent then
+        return List
+    end
+
+    for _, Object in ipairs(Trophy:GetDescendants()) do
+
+        if Object:IsA("ProximityPrompt")
+            and Object.Enabled
+            and GetPromptPart(Object) then
+
+            table.insert(List, Object)
+        end
+    end
+
+    return List
 end
 
 --========================================================--
@@ -1035,11 +1017,7 @@ end
 
 local function ActivatePrompt(Prompt)
 
-    if not Prompt then
-        return false
-    end
-
-    if not Prompt.Parent then
+    if not Prompt or not Prompt.Parent then
         return false
     end
 
@@ -1047,102 +1025,18 @@ local function ActivatePrompt(Prompt)
         return false
     end
 
-    local OldLOS =
-        Prompt.RequiresLineOfSight
-
-    local OldDistance =
-        Prompt.MaxActivationDistance
-
-    pcall(function()
-
-        Prompt.RequiresLineOfSight = false
-        Prompt.MaxActivationDistance = 100000
-
-    end)
-
     local Success = pcall(function()
 
         Prompt:InputHoldBegin()
 
         task.wait(
-            math.max(
-                Prompt.HoldDuration,
-                0.08
-            )
+            math.max(Prompt.HoldDuration, 0.08)
         )
 
         Prompt:InputHoldEnd()
-
-    end)
-
-    pcall(function()
-
-        Prompt.RequiresLineOfSight =
-            OldLOS
-
-        Prompt.MaxActivationDistance =
-            OldDistance
-
     end)
 
     return Success
-
-end
-
---========================================================--
--- ACHAR PROMPT MAIS PRÓXIMO
---========================================================--
-
-local function ActivateNearbyPrompt(Root)
-
-    if not Root then
-        return false
-    end
-
-    local ClosestPrompt = nil
-    local ClosestDistance = 15
-
-    for _, Object in
-        ipairs(workspace:GetDescendants()) do
-
-        if Object:IsA("ProximityPrompt")
-            and Object.Enabled then
-
-            local Part =
-                GetPromptPart(Object)
-
-            if Part then
-
-                local Distance =
-                    (Part.Position -
-                    Root.Position).Magnitude
-
-                if Distance <= ClosestDistance then
-
-                    ClosestDistance =
-                        Distance
-
-                    ClosestPrompt =
-                        Object
-
-                end
-
-            end
-
-        end
-
-    end
-
-    if ClosestPrompt then
-
-        return ActivatePrompt(
-            ClosestPrompt
-        )
-
-    end
-
-    return false
-
 end
 
 --========================================================--
@@ -1151,27 +1045,19 @@ end
 
 local Busy = false
 
-local function TeleportAndInteract(
-    X,
-    Y,
-    Z
-)
+local function TeleportAndInteract(X, Y, Z)
 
     if Busy then
         return
     end
 
-    local Character =
-        Player.Character
+    local Character = Player.Character
 
     if not Character then
         return
     end
 
-    local Root =
-        Character:FindFirstChild(
-            "HumanoidRootPart"
-        )
+    local Root = Character:FindFirstChild("HumanoidRootPart")
 
     if not Root then
         return
@@ -1179,27 +1065,44 @@ local function TeleportAndInteract(
 
     Busy = true
 
-    Root.CFrame =
-        CFrame.new(X, Y, Z)
+    Root.CFrame = CFrame.new(X, Y, Z)
 
     task.wait(0.15)
 
     Root.CFrame =
         CFrame.new(Root.Position) *
-        CFrame.Angles(
-            math.rad(-90),
-            0,
-            0
-        )
+        CFrame.Angles(math.rad(-90), 0, 0)
 
     task.wait(0.15)
 
-    ActivateNearbyPrompt(Root)
+    local ClosestPrompt = nil
+    local ClosestDistance = 15
+
+    for _, Object in ipairs(workspace:GetDescendants()) do
+
+        if Object:IsA("ProximityPrompt") and Object.Enabled then
+
+            local Part = GetPromptPart(Object)
+
+            if Part then
+
+                local Distance =
+                    (Part.Position - Root.Position).Magnitude
+
+                if Distance <= ClosestDistance then
+                    ClosestDistance = Distance
+                    ClosestPrompt = Object
+                end
+            end
+        end
+    end
+
+    if ClosestPrompt then
+        ActivatePrompt(ClosestPrompt)
+    end
 
     task.wait(0.25)
-
     Busy = false
-
 end
 
 --========================================================--
@@ -1208,65 +1111,31 @@ end
 
 for Index, Data in ipairs(Coordinates) do
 
-    local Button =
-        Instance.new("TextButton")
+    local Button = Instance.new("TextButton")
 
-    Button.Name =
-        "Coordinate_" .. Index
-
+    Button.Name = "Coordinate_" .. Index
     Button.LayoutOrder = Index
-
-    Button.Size =
-        UDim2.new(0, 138, 0, 50)
-
-    Button.BackgroundColor3 =
-        Color3.fromRGB(
-            255,
-            255,
-            255
-        )
-
+    Button.Size = UDim2.new(0, 138, 0, 50)
+    Button.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
     Button.BackgroundTransparency = 0.65
     Button.BorderSizePixel = 0
-
-    Button.Text =
-        Data[1]
-
-    Button.TextColor3 =
-        Color3.fromRGB(
-            20,
-            20,
-            20
-        )
-
+    Button.Text = Data[1]
+    Button.TextColor3 = Color3.fromRGB(20, 20, 20)
     Button.TextSize = 16
     Button.Font = Enum.Font.SciFi
     Button.TextWrapped = true
-
     Button.AutoButtonColor = false
     Button.Active = true
     Button.Selectable = true
     Button.ZIndex = 25
     Button.Parent = Scroll
 
-    local Corner =
-        Instance.new("UICorner")
-
-    Corner.CornerRadius =
-        UDim.new(0, 8)
-
+    local Corner = Instance.new("UICorner")
+    Corner.CornerRadius = UDim.new(0, 8)
     Corner.Parent = Button
 
-    local Stroke =
-        Instance.new("UIStroke")
-
-    Stroke.Color =
-        Color3.fromRGB(
-            255,
-            255,
-            255
-        )
-
+    local Stroke = Instance.new("UIStroke")
+    Stroke.Color = Color3.fromRGB(255, 255, 255)
     Stroke.Thickness = 1.5
     Stroke.Transparency = 0.05
     Stroke.Parent = Button
@@ -1274,51 +1143,33 @@ for Index, Data in ipairs(Coordinates) do
     PressEffect(Button)
 
     Button.Activated:Connect(function()
-
         TeleportAndInteract(
             Data[2],
             Data[3],
             Data[4]
         )
-
     end)
-
 end
 
 --========================================================--
 -- BOTÕES INFERIORES
 --========================================================--
 
-local Bottom =
-    Instance.new("Frame")
+local Bottom = Instance.new("Frame")
 
 Bottom.Name = "BottomControls"
-
-Bottom.Size =
-    UDim2.new(1, -20, 0, 50)
-
-Bottom.Position =
-    UDim2.new(0, 10, 1, -82)
-
+Bottom.Size = UDim2.new(1, -20, 0, 50)
+Bottom.Position = UDim2.new(0, 10, 1, -82)
 Bottom.BackgroundTransparency = 1
 Bottom.ZIndex = 30
 Bottom.Parent = Main
 
-local BottomLayout =
-    Instance.new("UIListLayout")
+local BottomLayout = Instance.new("UIListLayout")
 
-BottomLayout.FillDirection =
-    Enum.FillDirection.Horizontal
-
-BottomLayout.HorizontalAlignment =
-    Enum.HorizontalAlignment.Center
-
-BottomLayout.VerticalAlignment =
-    Enum.VerticalAlignment.Center
-
-BottomLayout.Padding =
-    UDim.new(0, 7)
-
+BottomLayout.FillDirection = Enum.FillDirection.Horizontal
+BottomLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+BottomLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+BottomLayout.Padding = UDim.new(0, 7)
 BottomLayout.Parent = Bottom
 
 --========================================================--
@@ -1327,52 +1178,29 @@ BottomLayout.Parent = Bottom
 
 local TrophyOn = false
 
-local TrophyButton =
-    Instance.new("TextButton")
+local TrophyButton = Instance.new("TextButton")
 
-TrophyButton.Name =
-    "TrophyButton"
-
-TrophyButton.Size =
-    UDim2.new(0, 138, 0, 50)
-
-TrophyButton.BackgroundColor3 =
-    Color3.fromRGB(255, 255, 255)
-
+TrophyButton.Name = "TrophyButton"
+TrophyButton.Size = UDim2.new(0, 138, 0, 50)
+TrophyButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 TrophyButton.BackgroundTransparency = 0.65
 TrophyButton.BorderSizePixel = 0
-
-TrophyButton.Text =
-    "🏆 Troféis🏆 OFF"
-
-TrophyButton.TextColor3 =
-    Color3.fromRGB(20, 20, 20)
-
+TrophyButton.Text = "🏆 Troféis🏆 OFF"
+TrophyButton.TextColor3 = Color3.fromRGB(20, 20, 20)
 TrophyButton.TextSize = 13
 TrophyButton.Font = Enum.Font.SciFi
-
 TrophyButton.AutoButtonColor = false
 TrophyButton.ZIndex = 31
 TrophyButton.Parent = Bottom
 
-local TrophyCorner =
-    Instance.new("UICorner")
+local TrophyCorner = Instance.new("UICorner")
+TrophyCorner.CornerRadius = UDim.new(0, 8)
+TrophyCorner.Parent = TrophyButton
 
-TrophyCorner.CornerRadius =
-    UDim.new(0, 8)
-
-TrophyCorner.Parent =
-    TrophyButton
-
-local TrophyStroke =
-    Instance.new("UIStroke")
-
-TrophyStroke.Color =
-    Color3.fromRGB(255, 255, 255)
-
+local TrophyStroke = Instance.new("UIStroke")
+TrophyStroke.Color = Color3.fromRGB(255, 255, 255)
 TrophyStroke.Thickness = 1.5
-TrophyStroke.Parent =
-    TrophyButton
+TrophyStroke.Parent = TrophyButton
 
 PressEffect(TrophyButton)
 
@@ -1382,96 +1210,36 @@ PressEffect(TrophyButton)
 
 local TeleportingAll = false
 
-local AllButton =
-    Instance.new("TextButton")
+local AllButton = Instance.new("TextButton")
 
-AllButton.Name =
-    "TeleportAllTrophies"
-
-AllButton.Size =
-    UDim2.new(0, 138, 0, 50)
-
-AllButton.BackgroundColor3 =
-    Color3.fromRGB(255, 255, 255)
-
+AllButton.Name = "TeleportAllTrophies"
+AllButton.Size = UDim2.new(0, 138, 0, 50)
+AllButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 AllButton.BackgroundTransparency = 0.65
 AllButton.BorderSizePixel = 0
-
-AllButton.Text =
-    "🏆 TP TODOS OS TROFÉUS🏆"
-
-AllButton.TextColor3 =
-    Color3.fromRGB(20, 20, 20)
-
+AllButton.Text = "🏆 TP TODOS OS TROFÉUS🏆"
+AllButton.TextColor3 = Color3.fromRGB(20, 20, 20)
 AllButton.TextSize = 11
 AllButton.Font = Enum.Font.SciFi
 AllButton.TextWrapped = true
-
 AllButton.AutoButtonColor = false
 AllButton.Active = true
 AllButton.ZIndex = 31
 AllButton.Parent = Bottom
 
-local AllCorner =
-    Instance.new("UICorner")
+local AllCorner = Instance.new("UICorner")
+AllCorner.CornerRadius = UDim.new(0, 8)
+AllCorner.Parent = AllButton
 
-AllCorner.CornerRadius =
-    UDim.new(0, 8)
-
-AllCorner.Parent =
-    AllButton
-
-local AllStroke =
-    Instance.new("UIStroke")
-
-AllStroke.Color =
-    Color3.fromRGB(255, 255, 255)
-
+local AllStroke = Instance.new("UIStroke")
+AllStroke.Color = Color3.fromRGB(255, 255, 255)
 AllStroke.Thickness = 1.5
-AllStroke.Parent =
-    AllButton
+AllStroke.Parent = AllButton
 
 PressEffect(AllButton)
 
 --========================================================--
--- PEGAR TODOS OS PROMPTS
---========================================================--
-
-local function GetAllPrompts()
-
-    local List = {}
-
-    for _, Object in
-        ipairs(workspace:GetDescendants()) do
-
-        if Object:IsA("ProximityPrompt")
-            and Object.Enabled then
-
-            local Part =
-                GetPromptPart(Object)
-
-            if Part then
-
-                table.insert(
-                    List,
-                    {
-                        Prompt = Object,
-                        Part = Part
-                    }
-                )
-
-            end
-
-        end
-
-    end
-
-    return List
-
-end
-
---========================================================--
--- TP TODOS OS TROFÉUS
+-- TP TODOS OS TROFÉUS DEFAULT
 --========================================================--
 
 AllButton.Activated:Connect(function()
@@ -1480,233 +1248,261 @@ AllButton.Activated:Connect(function()
 
         TeleportingAll = false
 
-        AllButton.Text =
-            "🏆 TP TODOS OS TROFÉUS🏆"
+        AllButton.Text = "🏆 TP TODOS OS TROFÉUS🏆"
 
         return
     end
 
     TeleportingAll = true
-
-    AllButton.Text =
-        "⏳ TELEPORTANDO..."
+    AllButton.Text = "⏳ PROCURANDO..."
 
     task.spawn(function()
 
-        local Prompts =
-            GetAllPrompts()
+        local Trophies = GetNamedTrophies()
+        local Total = #Trophies
 
-        for _, Data in ipairs(Prompts) do
+        if Total == 0 then
+
+            AllButton.Text = "❌ DEFAULT NÃO ENCONTRADO"
+
+            task.wait(2)
+
+            if AllButton.Parent then
+                AllButton.Text = "🏆 TP TODOS OS TROFÉUS🏆"
+            end
+
+            TeleportingAll = false
+            return
+        end
+
+        local Collected = 0
+
+        for Index, Data in ipairs(Trophies) do
 
             if not TeleportingAll then
                 break
             end
 
-            local Character =
-                Player.Character
-
-            local Root =
-                Character and
-                Character:FindFirstChild(
-                    "HumanoidRootPart"
-                )
+            local Character = Player.Character
+            local Root = Character and Character:FindFirstChild("HumanoidRootPart")
 
             if not Root then
                 break
             end
 
-            Root.CFrame =
-                Data.Part.CFrame *
-                CFrame.new(0, 3, 0)
+            local Trophy = Data.Object
+            local Part = GetTrophyPart(Trophy)
 
-            task.wait(0.15)
+            if Trophy and Trophy.Parent and Part then
 
-            Root.CFrame =
-                CFrame.new(Root.Position) *
-                CFrame.Angles(
-                    math.rad(-90),
-                    0,
-                    0
-                )
+                AllButton.Text =
+                    "🏆 " .. Index .. "/" .. Total
 
-            task.wait(0.15)
+                Root.CFrame =
+                    Part.CFrame * CFrame.new(0, 3, 0)
 
-            if TeleportingAll then
+                task.wait(0.2)
 
-                ActivatePrompt(
-                    Data.Prompt
-                )
+                Root.CFrame =
+                    CFrame.new(Root.Position) *
+                    CFrame.Angles(math.rad(-90), 0, 0)
 
+                task.wait(0.2)
+
+                if TeleportingAll then
+
+                    local Prompts = GetTrophyPrompts(Trophy)
+
+                    for _, Prompt in ipairs(Prompts) do
+
+                        if not TeleportingAll then
+                            break
+                        end
+
+                        if Prompt.Parent and Prompt.Enabled then
+
+                            local PromptPart = GetPromptPart(Prompt)
+
+                            if PromptPart then
+
+                                local Distance =
+                                    (PromptPart.Position - Root.Position).Magnitude
+
+                                if Distance > 10 then
+                                    Root.CFrame =
+                                        PromptPart.CFrame * CFrame.new(0, 3, 0)
+
+                                    task.wait(0.2)
+                                end
+
+                                ActivatePrompt(Prompt)
+                                task.wait(0.25)
+                            end
+                        end
+                    end
+
+                    Collected = Collected + 1
+                end
             end
 
             task.wait(0.35)
-
         end
 
         TeleportingAll = false
 
         if AllButton.Parent then
 
-            AllButton.Text =
-                "🏆 TP TODOS OS TROFÉUS🏆"
+            if Collected > 0 then
+                AllButton.Text = "✅ FINALIZADO: " .. Collected
+            else
+                AllButton.Text = "🏆 TP TODOS OS TROFÉUS🏆"
+            end
 
+            task.wait(2)
+
+            if AllButton.Parent then
+                AllButton.Text = "🏆 TP TODOS OS TROFÉUS🏆"
+            end
         end
-
     end)
-
 end)
 
 --========================================================--
--- INDICADORES DOS PROMPTS
+-- INDICADORES DOS TROFÉUS DEFAULT
 --========================================================--
 
-local PromptFolder =
-    Instance.new("Folder")
+local PromptFolder = Instance.new("Folder")
 
-PromptFolder.Name =
-    "PromptIndicators"
+PromptFolder.Name = "PromptIndicators"
+PromptFolder.Parent = Gui
 
-PromptFolder.Parent =
-    Gui
+local TrophyIndicators = {}
 
-local function CreateIndicator(Prompt)
+--========================================================--
+-- CRIAR CONTORNO E INDICADOR
+--========================================================--
 
-    local ID =
-        Prompt:GetDebugId()
+local function CreateTrophyIndicator(Trophy, Index)
 
-    if PromptFolder:FindFirstChild(ID) then
-        return
+    if TrophyIndicators[Trophy] then
+        return TrophyIndicators[Trophy]
     end
 
-    local Part =
-        GetPromptPart(Prompt)
+    local Part = GetTrophyPart(Trophy)
 
     if not Part then
-        return
+        return nil
     end
 
-    local Billboard =
-        Instance.new("BillboardGui")
+    local Container = Instance.new("Folder")
+    Container.Name = "Trophy_" .. Index
+    Container.Parent = PromptFolder
 
-    Billboard.Name = ID
+    -- CONTORNO AMARELO
+
+    local Highlight = Instance.new("Highlight")
+
+    Highlight.Name = "TrophyHighlight"
+    Highlight.Adornee = Trophy
+    Highlight.FillTransparency = 1
+    Highlight.OutlineColor = Color3.fromRGB(255, 230, 0)
+    Highlight.OutlineTransparency = 0
+    Highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+    Highlight.Parent = Container
+
+    -- INDICADOR DE DISTÂNCIA
+
+    local Billboard = Instance.new("BillboardGui")
+
+    Billboard.Name = "TrophyDistance"
     Billboard.Adornee = Part
-
-    Billboard.Size =
-        UDim2.new(0, 150, 0, 45)
-
-    Billboard.StudsOffset =
-        Vector3.new(0, 3, 0)
-
+    Billboard.Size = UDim2.new(0, 150, 0, 45)
+    Billboard.StudsOffset = Vector3.new(0, 3, 0)
     Billboard.AlwaysOnTop = true
     Billboard.MaxDistance = math.huge
-    Billboard.Parent =
-        PromptFolder
+    Billboard.Parent = Container
 
-    local Label =
-        Instance.new("TextLabel")
+    local Label = Instance.new("TextLabel")
 
-    Label.Size =
-        UDim2.new(1, 0, 1, 0)
-
-    Label.BackgroundColor3 =
-        Color3.fromRGB(20, 20, 20)
-
+    Label.Size = UDim2.new(1, 0, 1, 0)
+    Label.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
     Label.BackgroundTransparency = 0.25
-
-    Label.TextColor3 =
-        Color3.fromRGB(255, 255, 255)
-
+    Label.TextColor3 = Color3.fromRGB(255, 255, 255)
     Label.TextSize = 17
     Label.Font = Enum.Font.SciFi
     Label.TextStrokeTransparency = 0
-
-    Label.Text = "E • 0m"
+    Label.Text = "🏆 • 0m"
     Label.Parent = Billboard
 
-    local Corner =
-        Instance.new("UICorner")
-
-    Corner.CornerRadius =
-        UDim.new(0, 8)
-
+    local Corner = Instance.new("UICorner")
+    Corner.CornerRadius = UDim.new(0, 8)
     Corner.Parent = Label
 
-    local Stroke =
-        Instance.new("UIStroke")
-
-    Stroke.Color =
-        Color3.fromRGB(255, 255, 255)
-
+    local Stroke = Instance.new("UIStroke")
+    Stroke.Color = Color3.fromRGB(255, 230, 0)
     Stroke.Thickness = 1.5
     Stroke.Parent = Label
 
+    TrophyIndicators[Trophy] = {
+        Container = Container,
+        Highlight = Highlight,
+        Billboard = Billboard,
+        Label = Label
+    }
+
+    return TrophyIndicators[Trophy]
 end
 
 --========================================================--
 -- ATUALIZAR INDICADORES
 --========================================================--
 
+local function ClearTrophyIndicators()
+
+    for Trophy, Data in pairs(TrophyIndicators) do
+
+        if Data.Container then
+            Data.Container:Destroy()
+        end
+
+        TrophyIndicators[Trophy] = nil
+    end
+end
+
 local function UpdateIndicators()
 
     if not TrophyOn then
-
-        for _, Object in
-            ipairs(PromptFolder:GetChildren()) do
-
-            Object:Destroy()
-
-        end
-
+        ClearTrophyIndicators()
         return
     end
 
+    local Trophies = GetNamedTrophies()
     local Existing = {}
 
-    for _, Object in
-        ipairs(workspace:GetDescendants()) do
+    local Character = Player.Character
+    local Root = Character and Character:FindFirstChild("HumanoidRootPart")
 
-        if Object:IsA("ProximityPrompt")
-            and Object.Enabled then
+    for Index, Data in ipairs(Trophies) do
 
-            local ID =
-                Object:GetDebugId()
+        local Trophy = Data.Object
+        local Part = GetTrophyPart(Trophy)
 
-            Existing[ID] = true
+        if Trophy and Trophy.Parent and Part then
 
-            pcall(function()
-                Object.RequiresLineOfSight = false
-            end)
+            Existing[Trophy] = true
 
-            CreateIndicator(Object)
+            local Indicator =
+                CreateTrophyIndicator(Trophy, Index)
 
-            local Part =
-                GetPromptPart(Object)
+            if Indicator then
 
-            local Billboard =
-                PromptFolder:FindFirstChild(ID)
+                Indicator.Highlight.Adornee = Trophy
+                Indicator.Billboard.Adornee = Part
 
-            local Character =
-                Player.Character
+                if Root then
 
-            local Root =
-                Character and
-                Character:FindFirstChild(
-                    "HumanoidRootPart"
-                )
-
-            if Part and Root and Billboard then
-
-                local Distance =
-                    (Part.Position -
-                    Root.Position).Magnitude
-
-                local Label =
-                    Billboard:
-                    FindFirstChildOfClass(
-                        "TextLabel"
-                    )
-
-                if Label then
+                    local Distance =
+                        (Part.Position - Root.Position).Magnitude
 
                     local Icon
 
@@ -1716,29 +1512,38 @@ local function UpdateIndicators()
                         Icon = "E"
                     end
 
-                    Label.Text =
-                        Icon ..
-                        " • " ..
-                        math.floor(Distance) ..
-                        "m"
+                    local HasPrompt = false
 
+                    for _, Prompt in ipairs(GetTrophyPrompts(Trophy)) do
+                        if Prompt.Enabled then
+                            HasPrompt = true
+                            break
+                        end
+                    end
+
+                    if HasPrompt then
+                        Indicator.Label.Text =
+                            Icon .. " • " .. math.floor(Distance) .. "m"
+                    else
+                        Indicator.Label.Text =
+                            "🏆 • " .. math.floor(Distance) .. "m"
+                    end
                 end
+            end
+        end
+    end
 
+    for Trophy, Data in pairs(TrophyIndicators) do
+
+        if not Existing[Trophy] or not Trophy.Parent then
+
+            if Data.Container then
+                Data.Container:Destroy()
             end
 
+            TrophyIndicators[Trophy] = nil
         end
-
     end
-
-    for _, Object in
-        ipairs(PromptFolder:GetChildren()) do
-
-        if not Existing[Object.Name] then
-            Object:Destroy()
-        end
-
-    end
-
 end
 
 --========================================================--
@@ -1747,23 +1552,16 @@ end
 
 TrophyButton.Activated:Connect(function()
 
-    TrophyOn =
-        not TrophyOn
+    TrophyOn = not TrophyOn
 
     if TrophyOn then
-
-        TrophyButton.Text =
-            "🏆 Troféis🏆 ON"
-
+        TrophyButton.Text = "🏆 Troféis🏆 ON"
     else
-
-        TrophyButton.Text =
-            "🏆 Troféis🏆 OFF"
-
+        TrophyButton.Text = "🏆 Troféis🏆 OFF"
+        ClearTrophyIndicators()
     end
 
     UpdateIndicators()
-
 end)
 
 --========================================================--
@@ -1772,47 +1570,38 @@ end)
 
 local IndicatorConnection
 
-IndicatorConnection =
-    RunService.RenderStepped:Connect(function()
+local UpdateTimer = 0
 
-        if TrophyOn then
-            UpdateIndicators()
-        end
+IndicatorConnection = RunService.RenderStepped:Connect(function(DeltaTime)
 
-    end)
+    if not TrophyOn then
+        return
+    end
+
+    UpdateTimer = UpdateTimer + DeltaTime
+
+    if UpdateTimer >= 0.2 then
+        UpdateTimer = 0
+        UpdateIndicators()
+    end
+end)
 
 --========================================================--
 -- ASSINATURA
 --========================================================--
 
-local Signature =
-    Instance.new("TextLabel")
+local Signature = Instance.new("TextLabel")
 
-Signature.Name =
-    "Signature"
-
-Signature.Size =
-    UDim2.new(1, -20, 0, 30)
-
-Signature.Position =
-    UDim2.new(0, 10, 1, -38)
-
+Signature.Name = "Signature"
+Signature.Size = UDim2.new(1, -20, 0, 30)
+Signature.Position = UDim2.new(0, 10, 1, -38)
 Signature.BackgroundTransparency = 1
-
-Signature.Text =
-    "🧱by henrique☢️"
-
-Signature.TextColor3 =
-    Color3.fromRGB(255, 255, 255)
-
+Signature.Text = "🧱by henrique☢️"
+Signature.TextColor3 = Color3.fromRGB(255, 255, 255)
 Signature.TextTransparency = 0.05
-
 Signature.TextSize = 17
 Signature.Font = Enum.Font.SciFi
-
-Signature.TextXAlignment =
-    Enum.TextXAlignment.Right
-
+Signature.TextXAlignment = Enum.TextXAlignment.Right
 Signature.ZIndex = 25
 Signature.Parent = Main
 
@@ -1825,14 +1614,19 @@ PressEffect(Close)
 Close.Activated:Connect(function()
 
     TeleportingAll = false
+    TrophyOn = false
 
     if IndicatorConnection then
         IndicatorConnection:Disconnect()
     end
 
-    PromptFolder:Destroy()
-    Gui:Destroy()
+    ClearTrophyIndicators()
 
+    if PromptFolder then
+        PromptFolder:Destroy()
+    end
+
+    Gui:Destroy()
 end)
 
 --========================================================--
@@ -1845,33 +1639,20 @@ local StartPosition
 
 TopBar.InputBegan:Connect(function(Input)
 
-    if Input.UserInputType ==
-        Enum.UserInputType.MouseButton1
-
-        or Input.UserInputType ==
-        Enum.UserInputType.Touch then
+    if Input.UserInputType == Enum.UserInputType.MouseButton1
+        or Input.UserInputType == Enum.UserInputType.Touch then
 
         Dragging = true
-
-        DragStart =
-            Input.Position
-
-        StartPosition =
-            Main.Position
+        DragStart = Input.Position
+        StartPosition = Main.Position
 
         Input.Changed:Connect(function()
 
-            if Input.UserInputState ==
-                Enum.UserInputState.End then
-
+            if Input.UserInputState == Enum.UserInputState.End then
                 Dragging = false
-
             end
-
         end)
-
     end
-
 end)
 
 UserInputService.InputChanged:Connect(function(Input)
@@ -1880,29 +1661,18 @@ UserInputService.InputChanged:Connect(function(Input)
         return
     end
 
-    if Input.UserInputType ==
-        Enum.UserInputType.MouseMovement
+    if Input.UserInputType == Enum.UserInputType.MouseMovement
+        or Input.UserInputType == Enum.UserInputType.Touch then
 
-        or Input.UserInputType ==
-        Enum.UserInputType.Touch then
+        local Delta = Input.Position - DragStart
 
-        local Delta =
-            Input.Position -
-            DragStart
-
-        Main.Position =
-            UDim2.new(
-                StartPosition.X.Scale,
-                StartPosition.X.Offset +
-                    Delta.X,
-
-                StartPosition.Y.Scale,
-                StartPosition.Y.Offset +
-                    Delta.Y
-            )
-
+        Main.Position = UDim2.new(
+            StartPosition.X.Scale,
+            StartPosition.X.Offset + Delta.X,
+            StartPosition.Y.Scale,
+            StartPosition.Y.Offset + Delta.Y
+        )
     end
-
 end)
 
 --========================================================--
